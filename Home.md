@@ -28,7 +28,7 @@
 * Spark / PostgreSQL / MongoDB / Python / R / Superset 等主流数据技术任你折腾
 * [Coursera](https://www.coursera.org) 2000余门精品课程免费学习
 * [O'Reilly Safaribooks](https://www.safaribooksonline.com) 上千万本技术书籍随时不限量取阅
-* [DataCamp](https://www.datacamp.com) VIP账号以及 [Codewars] (https://www.codewars.com) 刷题的日常
+* [DataCamp](https://www.datacamp.com) VIP账号以及 [Codewars](https://www.codewars.com) 刷题的日常
 * 早午餐、时令水果、弹性工作、定期团建、Macbook等福利等同全职
 * 和来自不同高校、不同背景的实习小伙伴们一起顶天立地！
 
