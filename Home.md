@@ -95,10 +95,3 @@ Never gonna know if you never ever try.
 #### 面试有些什么内容？需要做什么准备吗？
 
 面试非常easy，聊聊过去，聊聊未来，也许会做一份给Python数据分析初学者使用的Cheatsheet，也许会写写简单的SQL，也许会设计埋点或数据指标体系。总之不必过虑。
-
-
-
-
-```
-©️ 2017 GUANGHE XINZHI (BEIJING) TECHNOLOGY
-```
